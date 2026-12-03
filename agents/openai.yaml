@@ -1,0 +1,7 @@
+interface:
+  display_name: "Delegate to DeepSeek Harness"
+  short_description: "Delegate data runs and experiments to local DSH"
+  default_prompt: "Use $dsh-delegator to run this experiment through DeepSeek Harness, review the evidence, and iterate until it meets the acceptance criteria."
+
+policy:
+  allow_implicit_invocation: true
